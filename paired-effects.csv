@@ -1,0 +1,4 @@
+Contrast,Point_Estimate,CI_95_Low,CI_95_High
+B - A (Adopted Old),0.6083,0.5250,0.6917
+D - C (Adopted Old),0.6417,0.5583,0.7250
+(B - A) - (D - C) Provenance Mitigation,-0.0333,-0.1000,0.0417

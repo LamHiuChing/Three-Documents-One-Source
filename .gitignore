@@ -3,3 +3,4 @@ __pycache__/
 contexts.jsonl
 predictions.jsonl
 scored.jsonl
+__pycache__/
